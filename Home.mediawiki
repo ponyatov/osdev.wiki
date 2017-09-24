@@ -2,7 +2,23 @@ This project [http://wiki.osdev.org/FORTH was kicked out] from [http://wiki.osde
 
 = Implementing CLI (command-line interface) for your OS =
 
+When your OS will have first sparks of life, you are going to have some interface to interact with. The first and most powerful user interface is [[CLI]]: Command Line Interface.
+
+In now days most OSes uses GUI, but any advanced computer user wants to have some command shell, even on Android. This CLI let’s you do things fast and especially notable '''write scripts to automate your job'''.
+
+So command shell must be interpreter language by design, and you want control on its syntax and functionality. So it's time to dig into programming language implementation until you will be satisfied with your CLI.
+
 == FORTH as system core ==
+
+=== What is F ===
+
+F is old programming language was designed by Charles Moore in 70th for automation purposes (radiotelescope control).
+
+It is designed as most simple '''lowlevel''' language, so have no large usage thus its crypty syntax and has lot of assembly-like bitbang with stack and memory.
+
+=== Why F ===
+
+So here we will use F as first intro to interpreter (and compiler) design thanks to its '''terrible simplicity'''. In fact F has no lot of things must be implemented in programing language implementation so we focus on whole feel of interpreter.
 
 === FVM: Virtual Forth Machine ===
 
