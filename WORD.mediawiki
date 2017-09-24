@@ -2,5 +2,5 @@ In FORTH, '''WORD''' points on two items:
 
 * <code>WORD ( char -- string )</code> this word parses input stream, input: delimiter character, output: parsed string presumably the name of the word to be executed/compiled
 * language entity corresponds to '''procedure''' or '''function''' in other programming languages
-WORD is different compared to typical procedure or function: '''it uses global data container''' (data stack) for input and output data, and can be thinked as ''procedure without parameters''. [[FVM]] commands as primitive variant of word, also declared as <code>void command(void)</code>.
+WORD is different compared to typical procedure or function: '''it uses global data container''' ([[data stack]]) for input and output data, and can be thinked as ''procedure without parameters''. [[FVM]] commands as primitive variant of [[WORD|word]], also declared as <code>void command(void)</code>.
 
