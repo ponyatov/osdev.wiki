@@ -1,1 +1,7 @@
 = ByteCode =
+
+'''Bytecode is machine independent code representation'''. Program in bytecode must be executed by ''software bytecode interpreter'', emulates some sort of computer -- implements Virtual Machine (VM). Bytecode can be machine code for some well known CPU, including your host machine CPU itself, but must be interpreted by software to be called bytecode.
+
+If you do your own VM, you can select any variant of bytecode: it can be [[register machine|register]] or [[stack machine|stack]] virtual machine, with arbitrary memory architecture, command set, command encoding format and I/O. Or you can stay on some well known VM specification:
+* Java [[JVM]] /stack/
+* [http://www.vitanuova.com/inferno/papers/dis.html DIS] /register/ used as hardware independent kernel of [https://en.wikipedia.org/wiki/Inferno_(operating_system) Inferno OS]
