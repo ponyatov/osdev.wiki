@@ -1,3 +1,10 @@
-This project was kicked out from wiki.osdev.org, so I will place it's maanual here
+This project [http://wiki.osdev.org/FORTH was kicked out] from [http://wiki.osdev.org], so I will place it's maanual here
 
-= Implementing CLI (command-line inttterface) for your OS =
+= Implementing CLI (command-line interface) for your OS =
+
+== FORTH as system core ==
+
+=== FVM: Virtual Forth Machine ===
+
+=== Bytecode compiler using flex/bison ===
+
