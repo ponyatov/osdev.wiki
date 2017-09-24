@@ -1,3 +1,3 @@
 = Stack machine =
 
-Virtual Machines and CPUs uses [[stack]] as main data processing (hardware) storage, comparing to [[register virtual machine]]
+Virtual Machines and CPUs uses [[stack]] as main data processing (hardware) storage, comparing to [[register machine]]
