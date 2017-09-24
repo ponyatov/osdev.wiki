@@ -9,7 +9,7 @@ When your OS will have first sparks of life, you are going to have some interfac
 
 == Using flex/bison for simple CLI ==
 
-In this chapter you can see very basic examples on using standard [[flex/bison]] tools able to generate code you can embed into your OS and get command console with required syntax.
+In this chapter you can see very basic examples on using standard [[flex/bison]] tools able to generate code you can embed into your OS and get command console with required syntax, works as OS kernel itself.
 
 == Bytecode compiler using flex/bison ==
 
