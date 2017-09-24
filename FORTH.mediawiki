@@ -21,7 +21,7 @@ But FORTH was first written in machine code, and not goes to be far away. Writin
 
 If you do some error in code, you totally crash you system because you write something randomly in memory, or lost some operand in stack.
 
-So use FORTH only for demo purposes, or if you need some '''command interface must be ultra compact and easy to reimplement'''.
+So use FORTH only for demo purposes, or if you need some ''command interface must be ultra compact and easy to reimplement''.
 
 And don’t ever think about writing some less or more complex application in it. In result you will end up with something cryptic and not supportable.
 
