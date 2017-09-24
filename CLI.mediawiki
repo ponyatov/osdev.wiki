@@ -2,3 +2,8 @@
 
 See [http://wiki.osdev.org/Command_Line osdev]
 
+When your OS will have first sparks of life, you are going to have some interface to interact with. The first and most powerful user interface is CLI: Command Line Interface.
+
+In now days most OSes uses GUI, but any advanced computer user wants to have some command shell, even on Android. This CLI let’s you do things fast and especially notable '''write scripts to automate your job'''.
+
+So command shell must be interpreter language by design, and you want control on its syntax and functionality. So it's time to dig into programming language implementation until you will be satisfied with your CLI.
