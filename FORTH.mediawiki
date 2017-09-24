@@ -4,7 +4,7 @@ This page [http://wiki.osdev.org/FORTH was kicked out] from [http://wiki.osdev.o
 
 == What is FORTH ==
 
-FORTH is old programming language was designed by Charles Moore in 70th for automation purposes (radiotelescope control).
+FORTH is old programming language [https://en.wikipedia.org/wiki/Forth_(programming_language) was designed] by [https://en.wikipedia.org/wiki/Charles_H._Moore Charles H. Moore] in 70th for automation purposes (radiotelescope control).
 
 It is designed as most simple '''lowlevel''' language, so have no large usage thus its crypty syntax and has lot of assembly-like bitbang with stack and memory.
 
