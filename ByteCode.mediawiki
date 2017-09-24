@@ -5,3 +5,9 @@
 If you do your own VM, you can select any variant of bytecode: it can be [[register machine|register]] or [[stack machine|stack]] virtual machine, with arbitrary memory architecture, command set, command encoding format and I/O. Or you can stay on some well known VM specification:
 * Java [[JVM]] /stack/
 * [http://www.vitanuova.com/inferno/papers/dis.html DIS] /register/ used as hardware independent kernel of [https://en.wikipedia.org/wiki/Inferno_(operating_system) Inferno OS]
+
+Bytecode is not fast without some sort of [https://en.wikipedia.org/wiki/Just-in-time_compilation JIT] but gives lot of advantages:
+* unlimited debug -- you can write debug code in bytecode interpreter as complex as you want
+* you can play with multitasking without need of hardware support -- just switch memory areas
+* the same about clustering and cloud computing
+* and the main: '''you can run your system on top of any hardware/software platform''' as native application
