@@ -6,6 +6,7 @@ If you do your own VM, you can select any variant of bytecode: it can be [[regis
 * Java [[JVM]] /stack/
 * [http://www.vitanuova.com/inferno/papers/dis.html DIS] /register/ used as hardware independent kernel of [https://en.wikipedia.org/wiki/Inferno_(operating_system) Inferno OS]
 * .NET/mono platform
+* lot of dynamic language runtimes (Python,SmallTalk,Perl,...)
 
 Bytecode is not fast without some sort of [https://en.wikipedia.org/wiki/Just-in-time_compilation JIT] but gives lot of advantages:
 * unlimited debug -- you can write debug code in bytecode interpreter as complex as you want
