@@ -10,6 +10,7 @@ If you do your own VM, you can select any variant of bytecode: it can be [[regis
 
 Bytecode is not fast without some sort of [https://en.wikipedia.org/wiki/Just-in-time_compilation JIT] but gives lot of advantages:
 * unlimited debug -- you can write debug code in bytecode interpreter as complex as you want
+* unlimited and easy expanding -- plug any API or library as command set extension, or map it via RPC
 * you can play with multitasking without need of hardware support -- just switch memory areas
 * the same about clustering and cloud computing
 * and the main: '''you can run your system on top of any hardware/software platform''' as native application
