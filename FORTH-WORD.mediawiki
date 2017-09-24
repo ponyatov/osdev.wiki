@@ -1,0 +1,3 @@
+In FORTH, '''WORD''' points on two items:
+* language entity corresponds to '''procedure''' or '''function''' in other programming languages
+* <code>WORD ( char -- string )</code> this word parses input stream, input: delimiter character, output: parsed string presumably the name of the word to be executed/compiled
