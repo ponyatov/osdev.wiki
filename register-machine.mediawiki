@@ -1,0 +1,5 @@
+= Register machine =
+
+Virtual Machines and CPUs uses [[register|registers]] as main data processing (hardware) storage, comparing to [[stack machine]].
+
+The most CPUs nowdays available are register machines. [[RISC]] processors have effective register pool implementation allows to do operations between any registers, comparing to [[CISC]] processors (like i8080, Z80, 8086) which allow to do it using specially dedicated [[accumulator register]] (<code>A</code>, <code>AX/AH/AL</code>).
