@@ -26,3 +26,11 @@ So use FORTH only for demo purposes, or if you need some ''command interface mus
 And don’t ever think about writing some less or more complex application in it. In result you will end up with something cryptic and not supportable.
 
 '''Don't stuck with FORTH. You was warned'''
+
+== How it works ==
+
+First read first pages of available [[Books]] on FORTH [starting,kelly] and play with entry code samples to get some experience with FORTH code and stack usage. Then you be able to understand some materials
+
+=== FVM: Forth Virtual Machine ===
+
+In [[FVM]] section you can see how FORTH machine works in detail, including [[ByteCode]] interpreter source code described.
