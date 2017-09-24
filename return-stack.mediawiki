@@ -1,0 +1,3 @@
+= Return stack =
+
+Comparing to other [[stack machine|stack virtual machines]], FORTH uses special dedicated stack to store return addresses, used by <code>call/ret</code> commands.
