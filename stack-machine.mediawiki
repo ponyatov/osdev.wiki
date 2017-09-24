@@ -1,3 +1,5 @@
 = Stack machine =
 
-Virtual Machines and CPUs uses [[stack]] as main data processing (hardware) storage, comparing to [[register machine]]
+Virtual Machines and CPUs uses [[stack]] as main data processing (hardware) storage, comparing to [[register machine]].
+
+The most well knows stack VMs are [[FORTH|FORTH systems]] and [[JVM]].
