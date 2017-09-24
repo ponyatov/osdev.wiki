@@ -9,7 +9,7 @@ When your OS will have first sparks of life, you are going to have some interfac
 
 == Using flex/bison for simple CLI ==
 
-In this chapter you can see very basic examples on using standard [[flex/bison]] tools able to generate code you can embed into your OS and get command console with required syntax, works as OS kernel itself.
+In this chapter you can see very basic examples on using standard [[flex/bison]] tools able to generate code you can embed into your OS and get command console with required syntax.
 
 == Bytecode compiler using flex/bison ==
 
@@ -17,4 +17,4 @@ Then we'll see in detail more complex flex/bison application -- bytecode compile
 
 == Interpreter ==
 
-And finally we'll implement full-featured [[Interpreter]] with infix syntax, dynamic memory with garbage collection, and SmallTalk-like object system with message passing
+And finally we'll implement full-featured [[Interpreter]] with infix syntax, dynamic memory with garbage collection, and SmallTalk-like object system with message passing, works as OS kernel itself.
