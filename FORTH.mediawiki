@@ -29,8 +29,8 @@ And don’t ever think about writing some less or more complex application in it
 
 == How it works ==
 
-First read first pages of available [[Books]] on FORTH [starting,kelly] and play with entry code samples to get some experience with FORTH code and stack usage. Then you be able to understand some materials
+First read first pages of available [[Books|books]] on FORTH [starting,kelly] and play with entry code samples to get some experience with FORTH code and stack usage. Then you be able to understand some materials
 
 === FVM: Forth Virtual Machine ===
 
-In [[FVM]] section you can see how FORTH machine works in detail, including [[ByteCode]] interpreter source code described.
+In [[FVM]] section you can see how FORTH machine works in detail, including [[ByteCode|bytecode]] interpreter source code described.
