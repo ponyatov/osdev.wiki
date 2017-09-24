@@ -1,0 +1,9 @@
+== Full-featured Interpreter ==
+
+Here we'll implement full-featured Interpreter with 
+* infix pythonic syntax, 
+* dynamic memory with garbage collection, and 
+* SmallTalk-like '''live object system''' with message passing, 
+* works as OS kernel itself.
+
+This approach with "language-based" OSes was widely used in older days computers, see [https://en.wikipedia.org/wiki/Sinclair_BASIC ROM BASIC]s, [https://en.wikipedia.org/wiki/Open_Firmware OpenFirmare], [https://en.wikipedia.org/wiki/Oberon_(programming_language) Oberon],.. But nowadays we've lost this powerful way.
