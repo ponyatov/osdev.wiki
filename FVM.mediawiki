@@ -23,3 +23,14 @@ So now we can write some code to implement:
  extern  int32_t D[Dsz],Dp=0;	// data stack
  extern uint32_t R[Rsz],Rp=0;	// return stack
 </source>
+
+Here we used primitive fixed size array as most simple way to allocate. If you want, you can extend this scheme, for example rewrite this code with C++/STL and use variable size arrays.
+
+== Memory ==
+
+FORTH has lot of implementation variants:
+* real machine code with machine <code>call</code> instruction (in fact not much faster as others)
+* only addresses, and special [[address interpreter]]
+* [[ByteCode|bytecode]] uses machine independent code representation
+
+For easy learning and portability purposes we selected last [[ByteCode|bytecode]] variant.
