@@ -1,0 +1,5 @@
+= Data Stack =
+
+Data stack in FORTH is '''global structure''' targetted for data interchange between [[WORD|words]].
+
+It is signature element of FORTH language, or any other [[stack machine]]s, like Java JVM.
