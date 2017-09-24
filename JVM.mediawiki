@@ -1,0 +1,8 @@
+= JVM: Java Virtual Machine =
+
+From [https://en.wikipedia.org/wiki/Java_virtual_machine wikipedia]:
+
+It is an abstract computing machine that enables a computer to run a Java program. 
+Specification and implementation notions of the JVM must be separated. The ''specification is a document'' that formally describes what is required of a JVM implementation. A JVM ''implementation is a computer program'' that meets the requirements of the JVM specification. 
+
+Java Runtime Environment (JRE) is a software package that contains what is required to run a Java program. It includes a Java Virtual Machine implementation together with an implementation of the Java Class Library. The Oracle Corporation, which owns the Java trademark, distributes a Java Runtime environment with their Java Virtual Machine called HotSpot.
