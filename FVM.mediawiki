@@ -7,3 +7,19 @@ From your experiments (you can use [https://www.gnu.org/software/gforth/ Gforth]
 * [[data stack]] for data transfer between [[WORD|word]]s
 * [[return stack]] stores return addresses of [[threaded code]]
 * '''instruction pointer''' to current command to be executed
+
+So now we can write some code to implement:
+
+<source lang="C++">
+				// FVM configuration
+ #define Msz 0x10000
+ #define Rsz 0x1000
+ #define Dsz 0x100
+
+ #include <stdint.h>
+
+ extern uint8_t  M[Msz];	// main memory (bytecode and data storage)
+ extern uint32_t Ip=0;		// instruction pointer
+ extern  int32_t D[Dsz],Dp=0;	// data stack
+ extern uint32_t R[Rsz],Rp=0;	// return stack
+</source>
