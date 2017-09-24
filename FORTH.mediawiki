@@ -2,17 +2,17 @@ This page [http://wiki.osdev.org/FORTH was kicked out] from [http://wiki.osdev.o
 
 = FORTH as system core =
 
-=== What is FORTH ===
+== What is FORTH ==
 
 FORTH is old programming language was designed by Charles Moore in 70th for automation purposes (radiotelescope control).
 
 It is designed as most simple '''lowlevel''' language, so have no large usage thus its crypty syntax and has lot of assembly-like bitbang with stack and memory.
 
-=== Why FORTH ===
+== Why FORTH ==
 
 So here we will use FORTH as first intro to interpreter (and compiler) design thanks to its '''terrible simplicity'''. In fact FORTH has no lot of things must be implemented in programing language implementation so we focus on whole feel of interpreter.
 
-=== Don't stuck with FORTH ===
+== Don't stuck with FORTH ==
 '''DISCLAIMER:'''
 
 '''FORTH simplicity is catch for newbie'''. You feel that understand system whole, and in every point. You can rewrite it from scratch in few days. When I was at school I did 64K FORTH in assembly language in two weeks having no knowledge about 8086 architecture from start.
