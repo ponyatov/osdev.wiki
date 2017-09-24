@@ -1,3 +1,9 @@
 = FVM: Forth Virtual Machine =
 
-First read first pages of available books on F [starting,kelly] and play with entry code samples to get some experience with F code and stack usage.
+First read first pages of available [[Books|books]] on FORTH [starting,kelly] and play with entry code samples to get some experience with FORTH code and stack usage.
+
+From your experiments (you can use [https://www.gnu.org/software/gforth/ Gforth] as testbench) you can see some elements of FORTH system:
+* [[bytecode memory|memory]] where executable code and data resides
+* [[data stack]] for data transfer between [[WORD|word]]s
+* [[return stack]] stores return addresses of [[threaded code]]
+* '''instruction pointer''' to current command to be executed
