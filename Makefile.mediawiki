@@ -14,7 +14,7 @@ Target means not platform [[TARGET]], but simple keyword or concrete file name t
 
 == Some hints ==
 
-Any vriable can be overriden by running <code>make VAR=newval...</code>, this will be useful if you want non-default [[TARGET]] for example.
+Any variable can be overriden by running <code>make VAR=newval...</code>, this will be useful if you want non-default [[TARGET]] for example.
 
 <code>CWD = $(CURDIR)</code> full path to current working directory, must be prefix for other work dirs
 
