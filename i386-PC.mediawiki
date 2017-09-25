@@ -1,0 +1,10 @@
+= i386 PC =
+
+This type of computer is widely used everywhere. We mostly interested in it because there is lot of virtualization systems able to run [[i386]] code:
+* [[QEMU]]
+* [[bochs]]
+* [[VirtualPC]]
+* [[VmWare]]
+
+So using some of this PC emulator, you can experiment with your code as you want without risk of crash or data lost. And good VM lets you run code almost native with high computing speed still having sandbox protection.
+'''Never run your OS on your working computer -- use VM or special dedicated old stuff'''
