@@ -20,3 +20,7 @@ Then we'll see in detail more complex flex/bison application -- bytecode compile
 == Interpreter ==
 
 And finally we'll implement full-featured [[Interpreter]] with infix syntax, dynamic memory with garbage collection, and SmallTalk-like object system with message passing, works as OS kernel itself.
+
+= References =
+
+[[Books]]
