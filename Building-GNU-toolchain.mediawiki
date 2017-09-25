@@ -1,0 +1,7 @@
+= Building GNU toolchain from sources (simple variant) =
+
+Typically, a typical distribution of [[GNU toolchain]] for your [[HOST|working OS]] is sufficient . But sometimes you may need the latest compiler version or some special build with an atypical set of options.
+
+First run <code>make dirs</code> to create directory structure and <code>make gz</code> for source code download.
+
+Default [[TARGET]] platform [[triplet]] will be [[i386-elf]]. See [[Makefile]] for details.
