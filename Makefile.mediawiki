@@ -11,3 +11,23 @@ Target means not platform [[TARGET]], but simple keyword or concrete file name t
 <code>linux</code> build & run demo as Linux guest
 
 <code>win32</code> build & run demo as Windows win32 guest
+
+== Some hints ==
+
+<code>CWD = $(CURDIR)</code> full path to current working directory, must be prefix for other work dirs
+
+<code>GZ = $(CWD)/gz</code> source code archives in .tar.'''gz''' ...
+
+<code>SRC = $(CWD)/src</code> programs unpacked source code
+
+<code>TMP = $(CWD/tmp</code> temp dir for build from source, and misc temp files
+
+<code>TARGET ?= i386-elf</code> define [[TARGET]] platform [[triplet]] for [[cross-compiling]]
+
+== Building GNU toolchain ==
+
+<code>dirs</code> create required directory structure
+
+<code>gz</code> download [[GNU toolchain]] source code packages
+
+<code>TARGET=<triplet></code> optional [[TARGET]] [[triplet]] selector, by default it will be [[i386-elf]]
