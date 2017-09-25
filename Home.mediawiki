@@ -3,7 +3,7 @@
 = Implementing CLI (command-line interface) for your OS =
 
 == CLI: Command Line Interface ==
-When your OS will have first sparks of life, you are going to have some interface to interact with. The first and most powerful user interface is [[CLI]]: Command Line Interface.
+When your OS will have first sparks of life, you are going to have some interface to interact with. The first and most powerful user interface is [[CLI]]: Command Line Interface (command console).
 
 == FORTH as system core ==
 
