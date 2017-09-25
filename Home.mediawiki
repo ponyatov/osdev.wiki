@@ -1,3 +1,5 @@
+[[Home/ru]]
+
 = Implementing CLI (command-line interface) for your OS =
 
 == CLI: Command Line Interface ==
