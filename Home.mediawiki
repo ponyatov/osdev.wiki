@@ -39,7 +39,7 @@ So if you still want to run our system on real hardware or under some virtualiza
 
 = Building GNU toolchain =
 
-For your work you may need selfbuild compiler and tools -- [[GNU toolchain]]. Typically, a typical distribution is sufficient for your [[HOST|working OS]]. But sometimes you may need the latest compiler version or some special build with an atypical set of options.
+For your work you may need [[Building GNU toolchain|selfbuild]] compiler and tools -- [[GNU toolchain]]. Typically, a typical distribution is sufficient for your [[HOST|working OS]]. But sometimes you may need the latest compiler version or some special build with an atypical set of options.
 
 == Building cross-compiler with canadian cross ==
 
