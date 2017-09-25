@@ -25,6 +25,18 @@ And finally we'll implement full-featured [[Interpreter]] with infix pythonic sy
 
 So if you still want to run our system on real hardware or under some virtualization engine, it's time to write some lowlevel code will bind our interpreter to [[Bare Metal]]
 
+== i386 PC ==
+
+[[i386 PC]]
+
+=== Boot using syslinux ===
+
+[[syslinux]] is compact powerful bootloader, can boot your OS from CD, USB, HDD and network
+
+== Raspberry Pi ==
+
+[[Raspberry Pi]] is widely available non-Intel platform, so you can be interested to make your port on [[Cortex-A/ARM]] architecture
+
 = Building GNU toolchain =
 
 For your work you may need selfbuild compiler and tools -- [[GNU toolchain]]. Typically, a typical distribution is sufficient for your [[HOST|working OS]]. But sometimes you may need the latest compiler version or some special build with an atypical set of options.
