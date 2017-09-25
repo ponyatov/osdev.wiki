@@ -21,6 +21,10 @@ Then we'll see in detail more complex flex/bison application -- [[BYteCode|bytec
 
 And finally we'll implement full-featured [[Interpreter]] with infix pythonic syntax, dynamic memory with garbage collection, and SmallTalk-like live object system with message passing, works as OS kernel itself.
 
+= Bare Metal =
+
+So if you still want to run our system on real hardware or under some virtualization engine, it's time to write some lowlevel code will bind our interpreter to [[Bare Metal]]
+
 = Building GNU toolchain =
 
 For your work you may need selfbuild compiler and tools -- [[GNU toolchain]]. Typically, a typical distribution is sufficient for your [[HOST|working OS]]. But sometimes you may need the latest compiler version or some special build with an atypical set of options.
