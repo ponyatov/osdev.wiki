@@ -21,6 +21,18 @@ Then we'll see in detail more complex flex/bison application -- [[BYteCode|bytec
 
 And finally we'll implement full-featured [[Interpreter]] with infix pythonic syntax, dynamic memory with garbage collection, and SmallTalk-like live object system with message passing, works as OS kernel itself.
 
+= Building GNU toolchain =
+
+For your work you may need selfbuild compiler and tools -- [[GNU toolchain]]. Typically, a typical distribution is sufficient for your [[HOST|working OS]]. But sometimes you may need the latest compiler version or some special build with an atypical set of options.
+
+== Building cross-compiler with canadian cross ==
+
+Under Windows for development for [[i386]] it is sufficient to use [[mingw32]] and one of the emulators [[QEMU]]/[[bochs]]. But you may need a [[cross compiler|cross compiler]] for some other processor, or a special build, such as a multitarget cross-compiler for a set of [[TARGET|target platforms]]). Trying to do this under Windows (using [[MSYS]] or [[Cygwin]]) will kill your brain. Therefore, you will have to install Linux at least in [[VirtualPC|virtual machine]] and compile your toolchain from sources using a rather complex [[BUILD]]-[[HOST]]-[[TARGET]] scheme called [[Canadian cross|canadian cross]].
+
+== Hacking LLVM ==
+
+If you want to play with optimizing compiler development, or run into computational tasks that require real machine code and hard optimization, then you may need to build the [[LLVM]] for your tasks. It is not realistic to do this under Windows. The use of [[LLVM]] also requires decent knowledge, so in this section you can find the information you need to get started.
+
 = References =
 
 [[Books]]
