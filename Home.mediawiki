@@ -33,6 +33,10 @@ Under Windows for development for [[i386]] it is sufficient to use [[mingw32]] a
 
 If you want to play with optimizing compiler development, or run into computational tasks that require real machine code and hard optimization, then you may need to build the [[LLVM]] for your tasks. It is not realistic to do this under Windows. The use of [[LLVM]] also requires decent knowledge, so in this section you can find the information you need to get started.
 
+= Makefile in depth =
+
+This project uses big [[Makefile]] which implements all build & run tasks, so you need some info how to run project elememnts, and how to use [[make|GNU Make]] and [[autotools|GNU Autotools]] to do your projects build tasks.
+
 = References =
 
 [[Books]]
