@@ -1,5 +1,3 @@
-[[FORTH:]]
-
 = FVM: Forth Virtual Machine =
 
 First read first pages of available [[Books|books]] on FORTH [starting,kelly] and play with entry code samples to get some experience with FORTH code and stack usage.
