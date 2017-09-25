@@ -1,0 +1,20 @@
+= Книги =
+
+&hearts; [kelly_ru] [http://www.forth.org.ru/~cactus/files/kelly.rar rar]
+''М.Келли'', ''Н.Спайс''
+'''Язык программирования ФОРТ'''
+
+[baranov_ru] [http://www.forth.org.ru/~cactus/files/baranov2.rar rar]
+''Баранов С.Н.'', ''Ноздрунов Н.Р.''
+'''Язык Форт и его реализации'''
+
+[thinking_ru] [http://www.forth.org.ru/~cactus/files/brodie.rar rar]
+''Лео Броуди''
+'''Способ мышления - ФОРТ. Язык и философия для решения задач.'''
+
+[semenov_ru] [http://www.forth.org.ru/~cactus/files/semenov.rar rar]
+''Семенов Ю.А.''
+'''Программирование на языке Форт'''
+
+[[Books|in english]]
+
