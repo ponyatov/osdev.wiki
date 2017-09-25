@@ -1,0 +1,9 @@
+= GNU toolchain =
+
+* [[gcc]] pure C compiler
+* [[g++]] C++ compiler
+* [[ld]] linker
+* [[as]] assembler
+* [[Make|make]] tool for bulding projects
+* [[gdb]] debugger
+* objdump, od,.. tools for working with binary object files
