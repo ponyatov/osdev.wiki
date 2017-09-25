@@ -1,3 +1,5 @@
 = Make =
 
-<code>make</code> processe [[Makefile]] in current directory, and do all work
+<code>make</code> processes [[Makefile]] in current directory, and do all works.
+
+To run make on Windows use <code>mingw32-make</code>.
