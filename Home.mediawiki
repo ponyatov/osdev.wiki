@@ -15,11 +15,11 @@ In this chapter you can see very basic examples on using standard [[flex/bison]]
 
 == Bytecode compiler using flex/bison ==
 
-Then we'll see in detail more complex flex/bison application -- bytecode compiler for [[FVM]], as sample of assembler you can write yourself from scratch. 
+Then we'll see in detail more complex flex/bison application -- [[BYteCode|bytecode]] compiler for [[FVM]], as sample of assembler you can write yourself from scratch. 
 
 == Interpreter ==
 
-And finally we'll implement full-featured [[Interpreter]] with infix syntax, dynamic memory with garbage collection, and SmallTalk-like object system with message passing, works as OS kernel itself.
+And finally we'll implement full-featured [[Interpreter]] with infix pythonic syntax, dynamic memory with garbage collection, and SmallTalk-like live object system with message passing, works as OS kernel itself.
 
 = References =
 
