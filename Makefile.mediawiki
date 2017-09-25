@@ -1,0 +1,13 @@
+= Using Makefile =
+
+All commands must be run with <code>make</code> on Linux, and <code>mingw32-make</code> on Windows.
+
+Command format: <code>[<vardefs>] [mingw32-]make [<vardefs>] <target></code>
+
+Target means not platform [[TARGET]], but simple keyword or concrete file name to be rebuilded.
+
+<code>pull</code> update from github repos
+
+<code>linux</code> build & run demo as Linux guest
+
+<code>win32</code> build & run demo as Windows win32 guest
