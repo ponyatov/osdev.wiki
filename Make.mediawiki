@@ -1,0 +1,3 @@
+= Make =
+
+<code>make</code> processe [[Makefile]] in current directory, and do all work
