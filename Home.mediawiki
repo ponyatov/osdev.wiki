@@ -7,7 +7,7 @@ When your OS will have first sparks of life, you are going to have some interfac
 
 == FORTH as system core ==
 
-[[FORTH]] is old programming language was designed by Charles Moore in 70th for automation purposes (radiotelescope control). Here we will use F as first intro to interpreter (and compiler) design thanks to its terrible simplicity. In fact F has no lot of things must be implemented in programing language implementation so we focus on whole feel of interpreter.
+[[FORTH]] is old programming language was designed by Charles Moore in 70th for automation purposes (radiotelescope control). Here we will use FORTH as first intro to interpreter (and compiler) design thanks to its terrible simplicity. In fact FORTH has no lot of things must be implemented in programing language implementation so we focus on whole feel of interpreter.
 
 == Using flex/bison for simple CLI ==
 
