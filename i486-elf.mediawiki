@@ -1,0 +1,6 @@
+= i486 elf =
+
+This is cross-compiler triplet for [[i386 PC]] if you want
+* hardware math on 80x87 FPU coprocessor
+* SMP multicore support
+* cache control commands
