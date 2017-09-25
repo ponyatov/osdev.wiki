@@ -14,6 +14,12 @@ Target means not platform [[TARGET]], but simple keyword or concrete file name t
 
 == Some hints ==
 
+You can detect number of CPU cores and run [[make]] in parallel:
+<source>
+CPU_CORES ?= $(shell grep processor /proc/cpuinfo |wc -l)
+MAKE = make -j$(CPU_CORES)
+</source>
+
 Any variable can be overriden by running <code>make VAR=newval...</code>, this will be useful if you want non-default [[TARGET]] for example.
 
 <code>CWD = $(CURDIR)</code> full path to current working directory, must be prefix for other work dirs
@@ -25,6 +31,8 @@ Any variable can be overriden by running <code>make VAR=newval...</code>, this w
 <code>TMP = $(CWD/tmp</code> temp dir for build from source, and misc temp files
 
 <code>TARGET ?= i386-elf</code> define [[TARGET]] platform [[triplet]] for [[cross-compiling]]
+
+<code>TC = $(CWD)/$(TARGET)</code> Target Cross-compiler directory: here [[Building GNU toolchain|cross-compiler will be placed]]
 
 == Template rules ==
 
