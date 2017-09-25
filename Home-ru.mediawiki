@@ -1,0 +1,26 @@
+[[Home|Home/en]]
+
+= Реализация CLI (command-line interface) для вашей OS =
+
+== CLI: Command Line Interface ==
+When your OS will have first sparks of life, you are going to have some interface to interact with. The first and most powerful user interface is [[CLI]]: Command Line Interface.
+
+== FORTH as system core ==
+
+[[FORTH]] is old programming language was designed by Charles Moore in 70th for automation purposes (radiotelescope control). Here we will use F as first intro to interpreter (and compiler) design thanks to its terrible simplicity. In fact F has no lot of things must be implemented in programing language implementation so we focus on whole feel of interpreter.
+
+== Using flex/bison for simple CLI ==
+
+In this chapter you can see very basic examples on using standard [[flex/bison]] tools able to generate code you can embed into your OS and get command console with required syntax.
+
+== Bytecode compiler using flex/bison ==
+
+Then we'll see in detail more complex flex/bison application -- bytecode compiler for [[FVM]], as sample of assembler you can write yourself from scratch. 
+
+== Interpreter ==
+
+And finally we'll implement full-featured [[Interpreter]] with infix syntax, dynamic memory with garbage collection, and SmallTalk-like object system with message passing, works as OS kernel itself.
+
+= Ссылки =
+
+[[Books/ru|Книги]]
