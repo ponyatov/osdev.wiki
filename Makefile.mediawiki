@@ -33,3 +33,7 @@ Any variable can be overriden by running <code>make VAR=newval...</code>, this w
 <code>gz</code> download [[GNU toolchain]] source code packages
 
 <code>TARGET=<triplet></code> optional [[TARGET]] [[triplet]] selector, by default it will be [[i386-elf]]
+
+<code>cross</code> build all [[Building GNU toolchain|simple cross-compiler suite]]
+
+<code>binutils</code> build only [[binutils]]
