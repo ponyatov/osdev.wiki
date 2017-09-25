@@ -26,6 +26,16 @@ Any variable can be overriden by running <code>make VAR=newval...</code>, this w
 
 <code>TARGET ?= i386-elf</code> define [[TARGET]] platform [[triplet]] for [[cross-compiling]]
 
+== Template rules ==
+
+We use this template rule to unpack any .tar.gz in src/ 
+<source>
+binutils: $(SRC)/$(BINUTILS)/README
+
+$(SRC)/%/README: $(GZ)/%.tar.gz
+	cd $(SRC) &&  zcat $< | tar x && touch $@
+</source>
+
 == Building GNU toolchain ==
 
 <code>dirs</code> create required directory structure
