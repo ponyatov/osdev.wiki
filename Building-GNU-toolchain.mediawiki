@@ -2,6 +2,18 @@
 
 Typically, a typical distribution of [[GNU toolchain]] for your [[HOST|working OS]] is sufficient . But sometimes you may need the latest compiler version or some special build with an atypical set of options.
 
+== Create dirs and download all required sources ==
+
 First run <code>make dirs</code> to create directory structure and <code>make gz</code> for source code download.
 
 Default [[TARGET]] platform [[triplet]] will be [[i386-elf]]. See [[Makefile]] for details. If you want to override it, run <code>make TARGET=<youwant> ...</code>
+
+== Build in RAM ==
+
+After downloading source archives by <code>make gz</code> you can do some '''very important hint''': if you have write access to your Linux system file <code>/etc/fstab</code>, and enought RAM, add this lines and <code>sudo mount src tmp</code> or <code>sudo mount -a</code>:
+<source>
+ tmpfs   /home/user/osdev/src    tmpfs   auto,uid=user,gid=user  0   0
+ tmpfs   /home/user/osdev/tmp    tmpfs   auto,uid=user,gid=user  0   0
+</source>
+
+Now all you sources and build files will live in RAM without trashing your hard drive. For SSD it is '''must do''' step
