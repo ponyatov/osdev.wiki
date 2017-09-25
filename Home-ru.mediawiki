@@ -1,25 +1,25 @@
 [[Home|Home/en]]
 
-= Реализация CLI (command-line interface) для вашей OS =
+= Реализация CLI (command-line interface) для вашей ОС =
 
-== CLI: Command Line Interface ==
-When your OS will have first sparks of life, you are going to have some interface to interact with. The first and most powerful user interface is [[CLI]]: Command Line Interface.
+== CLI: интерфейс командной строки ==
+Когда ваша ОС подаст первые признаки жизни, вы захотите добавить какой-то интерфейс для взаимодействия с ней. Наиболее мощный вариант, который первым приходит в голову -- [[CLI]]: интерфейс командной строки (командная консоль).
 
-== FORTH as system core ==
+== Язык Форт как ядро системы ==
 
-[[FORTH]] is old programming language was designed by Charles Moore in 70th for automation purposes (radiotelescope control). Here we will use F as first intro to interpreter (and compiler) design thanks to its terrible simplicity. In fact F has no lot of things must be implemented in programing language implementation so we focus on whole feel of interpreter.
+[[FORTH]] старый язык программирования созданный Чарльзом Муром (Charles Moore) в 70х годах для автоматизации (управления радиотелескопом). Здесь бы будем использовать Форт как первое введение в реализацию интерпретатора (и компилятора) благодаря его ужасной простоте. Фактически FORTH не имеет множества вещей которые должны быть в реализации языка программирования, так что мы сможем сфокусироваться на понимании интерпретатора в целом.
 
-== Using flex/bison for simple CLI ==
+== Использование flex/bison для простого CLI интерфейса ==
 
-In this chapter you can see very basic examples on using standard [[flex/bison]] tools able to generate code you can embed into your OS and get command console with required syntax.
+В этом разделе вы сможете увидеть самые простые примеры по использованию стандартных утилит [[flex/bison]] предназначенных для генерации кода, который вы можете встроить в вашу ОС и получить командную консоль с требуемым синтаксисом.
 
-== Bytecode compiler using flex/bison ==
+== Компилятор байткода с использованием flex/bison ==
 
-Then we'll see in detail more complex flex/bison application -- bytecode compiler for [[FVM]], as sample of assembler you can write yourself from scratch. 
+Затем мы рассмотрим в деталях более сложное применение flex/bison -- компилятор [[ByteCode|байткода]] для [[FVM]], как пример ассемблера который вы можете написать сами с нуля. 
 
-== Interpreter ==
+== Интерпретатор ==
 
-And finally we'll implement full-featured [[Interpreter]] with infix syntax, dynamic memory with garbage collection, and SmallTalk-like object system with message passing, works as OS kernel itself.
+И наконец мы реализуем полнофункциональный [[Interpreter|Интерпретатор]] с инфиксным питонским синтаксисом, динамической памятью со сборкой мусора, и SmallTalk-подобной живой объектной системой с передачей сообщений, работающим как ядро ОС.
 
 = Ссылки =
 
