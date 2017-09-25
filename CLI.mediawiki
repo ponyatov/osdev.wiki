@@ -14,5 +14,5 @@ So command shell must be interpreter language by design, and you want control on
 * Hard for beginner users
 </blockquote>
 
-Mammothshit, flex/bison will do all work in few seconds, you only need to describe grammar in two short files, and add some C(++) code doing all required work.
+Mammothshit, [[flex/bison]] will do all work in few seconds, you only need to describe grammar in two short files, and add some C(++) code doing all required work.
 
