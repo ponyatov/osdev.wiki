@@ -2,4 +2,4 @@
 
 This is '''minimal''' [[triplet]] for [[i386 PC]] cross-compiler build.
 
-If you want to do some math in your OS, replace it with [[i486-elf]] it will use hardware floating point on processors compatible with i486dx.
+If you want to do some math or multicore SMP in your OS, replace it with [[i486-elf]] it will use hardware floating point on processors compatible with i486dx.
