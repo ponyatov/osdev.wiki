@@ -32,7 +32,9 @@ Any variable can be overriden by running <code>make VAR=newval...</code>, this w
 
 <code>TARGET ?= i386-elf</code> define [[TARGET]] platform [[triplet]] for [[cross-compiling]]
 
-<code>TC = $(CWD)/$(TARGET)</code> Target Cross-compiler directory: here [[Building GNU toolchain|cross-compiler will be placed]]
+<code>ROOT = $(CWD)/$(TARGET)</code> Files specific for your [[TARGET]] platform, third-party libraries first of all
+
+<code>CROSS = $(ROOT).cross</code> cross-compiler directory: here [[Building GNU toolchain|cross-compiler will be placed]]
 
 == Template rules ==
 
