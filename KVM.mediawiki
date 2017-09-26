@@ -1,0 +1,3 @@
+= KVM =
+
+The most intersting mode for out purposes is hardware KVM virtualization under Linux -- this mode let's you run set of virtualized computing nodes on top of any Linux system.
