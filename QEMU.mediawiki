@@ -1,0 +1,10 @@
+= QEMU =
+
+[https://www.qemu.org/ QEMU] is a generic and open source machine emulator and '''virtualizer'''.
+
+* Linux: <code>sudo apt install qemu</code>
+* Windows: install [https://qemu.weilnetz.de/w32/ 32bit] or [https://qemu.weilnetz.de/w64/ 64bit] version
+
+== KVM ==
+
+The most intersting mode for out purposes is hardware [[KVM]] virtualization using [[qemu-kvm]] -- this mode let's you run set of virtualized computing nodes on top of any Linux system.
