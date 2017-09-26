@@ -4,7 +4,9 @@ Typically, a typical distribution of [[GNU toolchain]] for your [[HOST|working O
 
 == Create dirs and download all required sources ==
 
-First run <code>make dirs</code> to create directory structure and <code>make gz</code> for source code download.
+First run 
+* <code>make dirs</code> to create directory structure and 
+* <code>make gz</code> for source code download.
 
 Default [[TARGET]] platform [[triplet]] will be [[i386-elf]]. See [[Makefile]] for details. If you want to override it, run <code>make TARGET=<youwant> ...</code>
 
