@@ -25,6 +25,29 @@ And finally we'll implement full-featured [[Interpreter]] with infix pythonic sy
 
 So if you still want to run our system on real hardware or under some virtualization engine, it's time to write some lowlevel code will bind our interpreter to [[Bare Metal]]
 
+== Build from source ==
+
+=== git clone ===
+
+Clone latest <code>master</code> branch from [https://github.com/ponyatov/osdev/wiki GitHub] via command
+<source>linux:somewhere$ cd ~ ; git clone -o gh https://github.com/ponyatov/osdev/ ; cd osdev</source>
+
+=== Use kconfig for visual configuration ===
+
+If you want to give your users visual tool for preconfigure your OS, use [[kconfig]]
+
+<source>linux:~/osdev$ make clean menuconfig</source>
+
+=== Building GNU toolchain cross-compiler ===
+
+For your work you may need [[Building GNU toolchain|selfbuild]] compiler and tools -- [[GNU toolchain]]. Typically, a typical distribution for your [[HOST|working OS]] is sufficient. But sometimes you may need the latest compiler version or some special build with an atypical set of options.
+
+<source>linux:~/osdev$ make cross</source>
+
+==== Building cross-compiler with canadian cross ====
+
+Under Windows for development for [[i386]] it is sufficient to use [[mingw32]] and one of the emulators [[QEMU]]/[[bochs]]. But you may need a [[cross compiler|cross compiler]] for some other processor, or a special build, such as a multitarget cross-compiler for a set of [[TARGET|target platforms]]). Trying to do this under Windows (using [[MSYS]] or [[Cygwin]]) will kill your brain. Therefore, you will have to install Linux at least in [[VirtualPC|virtual machine]] and compile your toolchain from sources using a rather complex [[BUILD]]-[[HOST]]-[[TARGET]] scheme called [[Canadian cross|canadian cross]].
+
 == i386 PC ==
 
 [[i386 PC]]
@@ -37,21 +60,13 @@ So if you still want to run our system on real hardware or under some virtualiza
 
 [[Raspberry Pi]] is widely available non-Intel platform, so you can be interested to make your port on [[Cortex-A/ARM]] architecture
 
-= Building GNU toolchain =
-
-For your work you may need [[Building GNU toolchain|selfbuild]] compiler and tools -- [[GNU toolchain]]. Typically, a typical distribution for your [[HOST|working OS]] is sufficient. But sometimes you may need the latest compiler version or some special build with an atypical set of options.
-
-== Building cross-compiler with canadian cross ==
-
-Under Windows for development for [[i386]] it is sufficient to use [[mingw32]] and one of the emulators [[QEMU]]/[[bochs]]. But you may need a [[cross compiler|cross compiler]] for some other processor, or a special build, such as a multitarget cross-compiler for a set of [[TARGET|target platforms]]). Trying to do this under Windows (using [[MSYS]] or [[Cygwin]]) will kill your brain. Therefore, you will have to install Linux at least in [[VirtualPC|virtual machine]] and compile your toolchain from sources using a rather complex [[BUILD]]-[[HOST]]-[[TARGET]] scheme called [[Canadian cross|canadian cross]].
-
-== Hacking LLVM ==
-
-If you want to play with optimizing compiler development, or run into computational tasks that require real machine code and hard optimization, then you may need to build the [[LLVM]] for your tasks. It is not realistic to do this under Windows. The use of [[LLVM]] also requires decent knowledge, so in this section you can find the information you need to get started.
-
 = Makefile in depth =
 
 This project uses big [[Makefile]] which implements all build & run tasks, so you need some info how to run project elememnts, and how to use [[make|GNU Make]] and [[autotools|GNU Autotools]] to do your projects build tasks.
+
+= Hacking LLVM =
+
+If you want to play with optimizing compiler development, or run into computational tasks that require real machine code and hard optimization, then you may need to build the [[LLVM]] for your tasks. It is not realistic to do this under Windows. The use of [[LLVM]] also requires decent knowledge, so in this section you can find the information you need to get started.
 
 = References =
 
