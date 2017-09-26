@@ -52,6 +52,10 @@ Under Windows for development for [[i386]] it is sufficient to use [[mingw32]] a
 
 [[i386 PC]]
 
+=== Multiboot ===
+
+All modern boot loaders and [[QEMU]] with it's <code>-kernel</code> option supports [[Multiboot]] specification: you must compile OS kernel into ELF format, add special header, and any loader/[[QEMU]]/[[bochs]] will load your kernel without any questions, and also give you some information about system you run (RAM size,...).
+
 === Boot using syslinux ===
 
 [[syslinux]] is compact powerful bootloader, can boot your OS from CD, USB, HDD and network
