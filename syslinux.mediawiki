@@ -1,0 +1,6 @@
+= syslinux =
+
+[http://www.syslinux.org/ syslinux] is multifunctional boot loader for i386 and OS itself (it has some demo programs in COM32 format).
+
+== Build ==
+
