@@ -1,1 +1,7 @@
 = Using flex/bison as parser code generator =
+
+[[Lex]] (flex is it's modern version) and [[YACC]] (bison) is srandard well known tools included in evvery UNIX system distribution for writing text parsers for programming languages and rext data formats.
+
+* '''lex''' is first stage parses [[input stream]] using [[Regular Expressions]]
+* '''yacc''' implemmments [[syntax driven compilation]] method, uses lex-provided stream of [[tokens]] and process it in consecutive ? with language [[grammar]].
+
