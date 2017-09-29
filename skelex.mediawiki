@@ -1,0 +1,2 @@
+Typical [[skelex]] project uses parsing, consists of this files:
+* '''ypp.ypp''' language grammar specification uses some form of 
