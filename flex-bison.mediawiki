@@ -7,5 +7,6 @@ This two tools wors in pair:
 * '''yacc''' implemmments [[syntax driven compilation]] method, uses lex-provided stream of [[tokens]] and process it in consecutive ? with language [[grammar]].
 
 
-Typical [[skelex]] project uses parsing, consists of this files:
-* '''ypp.ypp''' language grammar specification uses some form of 
+Typical [[skelex]] project uses parsing, consists of two files:
+* '''.lex''' is [[lexer]] seeeet of regexp rules with C(++) code blocks, returns tokens to syntax parser
+* '''.ypp''' is [[syntax parser]] language grammar specification uses some form of [[BNF]] uses tokens stream from lexer
