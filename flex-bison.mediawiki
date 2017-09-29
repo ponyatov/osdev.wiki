@@ -8,5 +8,5 @@ This two tools wors in pair:
 
 
 Typical [[skelex]] project uses parsing, consists of two files:
-* '''.lex''' is [[lexer]] seeeet of regexp rules with C(++) code blocks, returns tokens to syntax parser
+* '''.lex''' is [[lexer]] set of regexp rules with C(++) code blocks, returns tokens to syntax parser
 * '''.ypp''' is [[syntax parser]] language grammar specification uses some form of [[BNF]] uses tokens stream from lexer
